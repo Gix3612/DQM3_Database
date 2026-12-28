@@ -163,7 +163,7 @@ ItemId,Name,Identifier,JapaneseName,Description,ItemTypeId,BuyPrice,SellPrice,HP
 177,Ring of Vigour+,ring-of-vigour-plus,,"(Defence +40, Granite Chin.) (Attack +10)",5,,,,,10,40,,,
 34,Ring of Wisdom,ring-of-wisdom,,Very slighlty increases wisdom. (+10),5,1000,100,,,,,,10,
 35,Ring of Wisdom+,ring-of-wisdom-plus,,Slightly increases wisdom. (+20),5,,,,,,,,20,
-16,Rockbomb Shard,rockbomb-shard,,"An unstable stone that explodes when it strikes its target. Almost kills a single enemy when used in battle, but the damage it inflicts will vary according to the target's resistance to instance death.",2,1500,150,,,,,,,
+16,Rockbomb Shard,rockbomb-shard,,"An unstable stone that explodes when it strikes its target. Almost kills a single enemy when used in battle, but the damage it inflicts will vary according to the target's resistance to instant death.",2,1500,150,,,,,,,
 172,Rousing Ring,rousing-ring,,"(Defence +40, Insomniac.)",5,,,,,,40,,,
 173,Rousing Ring+,rousing-ring-plus,,"(Defence +40, Insomniac.) (Wisdom +10)",5,,,,,,40,,10,
 53,Rubber Amulet,rubber-amulet,,Slightly increases defence (+10) and improves resistance to electricity (Zap Ward trait).,5,1500,150,,,,10,,,
