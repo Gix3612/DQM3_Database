@@ -256,4 +256,4 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 252,Zap Ward,zap-ward,,Slightly increases resistance to electrical attacks.,,,,,,,Increases resistance by 10%.
 28,Zapmeister,zapmeister,電撃のコツ,Increases the potency of electrical attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.
 53,Zombiesbane,zombiesbane,ゾンビキラー,Increases damage inflicted on monsters from the undead family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.
-261,Artful Dodger,artful-dodger,,,,,,,,,
+262,Artful Dodger,artful-dodger,,,,,,,,,
