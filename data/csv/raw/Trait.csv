@@ -256,4 +256,16 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 252,Zap Ward,zap-ward,,Slightly increases resistance to electrical attacks.,,,,,,,Increases resistance by 10%.
 28,Zapmeister,zapmeister,電撃のコツ,Increases the potency of electrical attacks and decreases their MP consumption.,,,,,,,Increases damage by 15%.
 53,Zombiesbane,zombiesbane,ゾンビキラー,Increases damage inflicted on monsters from the undead family and slightly lowers all resistances.,,,,,,,Increases damage by 100%. Lowers all resistances by 5%.
-262,Artful Dodger,artful-dodger,,,,,,,,,
+262,Artful Dodger,artful-dodger,,Slightly increases the chance of evading enemy attacks.,,,,,,,
+263,Critical Favourite,critical-favourite,,,,,,,,,
+264,Critical Thinker,critical-thinker,,,,,,,,,
+265,Iota of Experience,experience-1,,Slightly increases experience gained in battles.,,,,,,,
+266,Modicum of Experience,experience-2,,Increases experience gained in battles.,,,,,,,
+267,Wealth of Experience,experience-3,,Significantly increases experience gained in battles.,,,,,,,
+268,Rummager,loot-1,,"After battle, slightly increases the drop rate of items.",,,,,,,
+269,Scavenger,loot-2,,"After battle, increases the drop rate of items.",,,,,,,
+270,Hoarder,loot-3,,"After battle, significantly increases the drop rate of items.",,,,,,,
+271,Gold Panner,gold-1,,Slightly increases gold obtained in battles.,,,,,,,
+272,Gold Digger,gold-2,,Increases gold obtained in battles.,,,,,,,
+273,Gold 3,gold-3,,Significantly increases gold obtained in battles.,,,,,,,
+274,,,Occasionally increases the success rate of scout attacks.,,,,,,,
