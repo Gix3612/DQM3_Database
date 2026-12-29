@@ -267,5 +267,5 @@ TraitId,Name,Identifier,JapaneseName,Description,HPBonus,MPBonus,AttackBonus,Def
 270,Hoarder,loot-3,,"After battle, significantly increases the drop rate of items.",,,,,,,
 271,Gold Panner,gold-1,,Slightly increases gold obtained in battles.,,,,,,,
 272,Gold Digger,gold-2,,Increases gold obtained in battles.,,,,,,,
-273,Gold 3,gold-3,,Significantly increases gold obtained in battles.,,,,,,,
-274,,,Occasionally increases the success rate of scout attacks.,,,,,,,
+273,Gold Miner,gold-3,,Significantly increases gold obtained in battles.,,,,,,,
+274,scout,scout,,Occasionally increases the success rate of scout attacks.,,,,,,,
