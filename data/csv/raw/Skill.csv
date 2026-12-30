@@ -19,7 +19,7 @@ SkillId,SkillTypeId,SkillTargetTypeId,Name,Identifier,JapaneseName,Description,M
 73,1,2,Brightsplitter,brightsplitter,閃光斬,Inflicts minor light-elemental slashing damage on all enemies.,15,1,8,1,,,1,Attack,250,,,,,1,1,1.200,0.000,0.000,,,
 40,3,3,Buff,buff,スカラ,Greatly increases the defence of a single ally for 4 to 7 turns.,3,1,,,,3,,Status,200,,,,,1,1,,,,100.000,100.000,
 132,3,2,Burning Breath,burning-breath,やけつく息,Lets out an exhalation of immobilisation that paralyses all enemies for 2 to 5 turns,4,1,16,3,,,,Status,200,,,,,1,1,,,,40.000,40.000,
-187,1,2,Butterfly Bop,butterfly-bop,アゲハ乱舞,"A dance that summons countless butterflies from the aether to attack all enemies. The higher the user's agility, the greter the damage that will be inflicted.",15,1,,5,,,,Stat-Agi,400,,,,,1,1,,0.188,0.213,,,
+187,1,2,Butterfly Bop,butterfly-bop,アゲハ乱舞,"A dance that summons countless butterflies from the aether to attack all enemies. The higher the user's agility, the greater the damage that will be inflicted.",15,1,,5,,,,Stat-Agi,400,,,,,1,1,,0.188,0.213,,,
 126,1,2,C-C-Cold Breath,c-c-cold-breath,かがやく息,Inflicts extreme ice-elemental breath damage on all enemies.,30,1,6,3,,,4,Damage,400,,,198,217,1,1,,,,,,
 124,1,2,Chilly Breath,chilly-breath,こおりの息,Inflicts medium ice-elemental breath damage on all enemies.,6,1,6,3,,,2,Damage,100,,,37,48,1,1,,,,,,
 34,2,4,Cock-a-Doodle-Doo,cock-a-doodle-doo,ザメハ,Cures all allies of sleep.,2,1,,,,,,Status,50,,,,,1,1,,,,100.000,100.000,
