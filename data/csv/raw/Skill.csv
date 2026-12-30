@@ -94,7 +94,7 @@ SkillId,SkillTypeId,SkillTargetTypeId,Name,Identifier,JapaneseName,Description,M
 64,3,2,Kamikazee,kamikazee,メガンテ,"Kills all enemies, but at the cost of the caster's life. The caster cannot be resurrected in the same battle. The higher the caster's wisdom, the more likely the spell is to succeed.",100,2,,,,,,,400,,,,,1,1,,,,,,
 150,3,2,Kanumb,kanumb,シビリーニョ,"Paralyses all enemies for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",15,1,16,,,,,Status,200,,,,,1,1,,,,20.000,40.000,
 152,3,4,Kaping,kaping,インテラ,Increases the wisdom of all allies for 4 to 7 turns.,4,1,,,,7,,Status,200,,,,,1,1,,,,100.000,100.000,
-43,3,2,Kasap,kasap,ルカナン,"Decreases the defence of all enemie for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",4,1,,,,4,,Status,200,,,,,1,1,,,,60.000,80.000,
+43,3,2,Kasap,kasap,ルカナン,"Decreases the defence of all enemies for 4 to 7 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",4,1,,,,4,,Status,200,,,,,1,1,,,,60.000,80.000,
 153,1,2,Kasizz,kasizz,ベギラゴン,Inflicts major light-elemental spell damage on all enemies.,22,1,8,4,,,3,Spell,200,250,999,100,220,1,1,,1.000,1.000,,,
 154,1,2,Kasizzle,kasizzle,ギラグレイド,Inflicts extreme light-elemental spell damage on all enemies.,54,1,8,4,,,4,Spell,400,500,3999,280,770,1,1,,1.000,1.000,,,
 59,3,2,Kasnooze,kasnooze,ラリホーマ,"Puts all enemies to sleep for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",8,1,15,,,,,Status,200,,,,,1,1,,,,40.000,60.000,
