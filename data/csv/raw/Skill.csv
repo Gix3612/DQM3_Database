@@ -29,7 +29,7 @@ SkillId,SkillTypeId,SkillTargetTypeId,Name,Identifier,JapaneseName,Description,M
 17,1,2,Crackle,crackle,ヒャダルコ,Inflicts medium ice-elemental spell damage on all enemies.,12,1,6,4,,,2,Spell,100,100,699,40,160,1,1,,1.000,1.000,,,
 12,1,2,Crag,crag,ジバリア,"Inflicts minor earth-elemental spell damage on all enemies, but not until the following round.",5,1,4,4,,,1,Spell,50,50,499,25,85,1,1,,1.000,1.000,,,
 13,1,2,Craggle,craggle,ジバリカ,"Inflicts medium earth-elemental spell damage on all enemies, but not until the following round.",12,1,4,4,,,2,Spell,100,100,699,50,160,1,1,,1.000,1.000,,,
-37,3,1,Critical Meltdown,critical-meltdown,会心封じ,Prevents a single enemy from inflicting hits for 4 to 7 turns.,6,1,,,,,,Status,300,,,,,1,1,,,,80.000,80.000,
+37,3,1,Critical Meltdown,critical-meltdown,会心封じ,Prevents a single enemy from inflicting critical hits for 4 to 7 turns.,6,1,,,,,,Status,300,,,,,1,1,,,,80.000,80.000,
 53,3,2,Dazzle,dazzle,マヌーサ,"Bedazzles all enemies for 2 to 5 turns. The higher the caster's wisdom, the more likely the spell is to succeed.",3,1,,,,,,Status,200,,,,,1,1,,,,60.000,80.000,
 108,3,2,Dazzleflash,dazzleflash,まぶしい光,Unleashes a blinding light that lowers the accuracy of enemy attacks for 2 to 5 turns.,2,1,11,,,12,,Status,200,,,,,1,1,,,,80.000,80.000,
 186,3,2,Death Dance,death-dance,死の踊り,A dance that kills all enemies instantly.,6,1,,5,,,,,250,,,,,1,1,,,,,,
